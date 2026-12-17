@@ -1,0 +1,6 @@
+interface:
+  display_name: "Parallax"
+  short_description: "Discover hidden needs, compare ideas and verify the result"
+  default_prompt: "Use $parallax to uncover what my brief may miss, learn from practitioners, compare approaches and verify the outcome."
+policy:
+  allow_implicit_invocation: false
