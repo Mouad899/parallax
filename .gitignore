@@ -13,7 +13,7 @@ Desktop.ini
 .vscode/
 .idea/
 
-# Local Parallax run scratch artifacts (keep out of repo)
-work-record.md
-coverage.json
-temp-skills/
+# Local Parallax run scratch artifacts at repo root (keep out of repo)
+/work-record.md
+/coverage.json
+/temp-skills/

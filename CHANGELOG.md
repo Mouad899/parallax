@@ -19,4 +19,4 @@ First public open-source release (following private iterations v1–v3).
   - `verification.md` — checklists for engineering, analysis, rendered/interactive work, and writing/media
 - **Optional coverage DAG checker (`skills/parallax/scripts/check_coverage.py`):** Zero-dependency Python 3.9+ script supporting `--plan`, delivery validation, `--changed` cascading recheck detection, duplicate-key detection, and cycle detection.
 - **Agent Skills packaging:** Standard `skills/parallax/` layout compatible with `npx skills add Mouad899/parallax`, Codex (`agents/openai.yaml` with `allow_implicit_invocation: false`), Claude Code, Antigravity, and Cursor.
-- **Repository polish:** MIT License, cross-agent `INSTALL.md`, contributor guide, unit tests, and GitHub Actions CI across Python 3.9, 3.11, and 3.13.
+- **Repository polish:** MIT License, cross-agent `INSTALL.md`, contributor guide, unit tests, and GitHub Actions CI across Python 3.10, 3.12, and 3.13.
